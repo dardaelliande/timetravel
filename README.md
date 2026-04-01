@@ -4,8 +4,11 @@ Kimi HSU
 Enzo AIME
 Swan CHEVALLEREAU
 
-**Preview**
+**Preview :**
 https://timetravel-kappa.vercel.app/
+
+**Github :**
+https://github.com/dardaelliande/timetravel
 
 # TimeTravel Agency - Webapp Interactive
 
