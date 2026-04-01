@@ -27,6 +27,12 @@ export default function ChatWidget() {
     scrollToBottom();
   }, [messages]);
 
+  useEffect(() => {
+    const handleOpen = () => setOpen(true);
+    window.addEventListener("open-chat", handleOpen);
+    return () => window.removeEventListener("open-chat", handleOpen);
+  }, []);
+
   const sendMessage = async () => {
     if (!input.trim() || loading) return;
 

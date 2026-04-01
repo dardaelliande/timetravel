@@ -5,9 +5,8 @@ import Link from "next/link";
 
 const NAV_LINKS = [
   { label: "Destinations", href: "#destinations", highlight: true },
-  { label: "About", href: "#about" },
-  { label: "Concierge", href: "#concierge" },
-  { label: "Booking", href: "#booking" },
+  { label: "Newsletter", href: "#newsletter" },
+  { label: "Contact", href: "#newsletter" },
 ];
 
 export default function Navbar() {
@@ -46,7 +45,10 @@ export default function Navbar() {
         {menuOpen ? "Close" : "Menu"}
       </button>
 
-      <button className="hidden lg:block border-[3px] border-stark-white bg-stark-white text-stark-black font-bold px-6 py-2 text-sm uppercase hover:bg-safety-orange hover:border-safety-orange transition-all">
+      <button
+        className="hidden lg:block border-[3px] border-stark-white bg-stark-white text-stark-black font-bold px-6 py-2 text-sm uppercase hover:bg-safety-orange hover:border-safety-orange transition-all"
+        onClick={() => window.dispatchEvent(new Event("open-chat"))}
+      >
         Inquire
       </button>
 
@@ -63,7 +65,13 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
-          <button className="border-[3px] border-stark-white bg-stark-white text-stark-black font-bold px-6 py-2 text-sm uppercase hover:bg-safety-orange hover:border-safety-orange transition-all mt-4 w-fit">
+          <button
+            className="border-[3px] border-stark-white bg-stark-white text-stark-black font-bold px-6 py-2 text-sm uppercase hover:bg-safety-orange hover:border-safety-orange transition-all mt-4 w-fit"
+            onClick={() => {
+              setMenuOpen(false);
+              window.dispatchEvent(new Event("open-chat"));
+            }}
+          >
             Inquire
           </button>
         </div>
