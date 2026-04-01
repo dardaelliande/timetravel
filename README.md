@@ -1,3 +1,12 @@
+**Groupe :**
+Ethan HUOT
+Kimi HSU
+Enzo AIME
+Swan CHEVALLEREAU
+
+**Preview**
+https://timetravel-kappa.vercel.app/
+
 # TimeTravel Agency - Webapp Interactive
 
 > Webapp pour une agence de voyage temporel fictive, créée avec IA générative pour le projet pédagogique M1/M2 Digital & IA.
